@@ -1,5 +1,3 @@
-# Hi 👋, I'm Ashiqur Rahman
-
 ![Ashiqur Rahman — Full-stack software engineer, open to offers](./ashiqur-banner.svg)
 
 I’m a full-stack software engineer. I build online stores, booking systems, and inventory tools with Laravel, React, and Next.js. I also build mobile apps with Flutter and work on technical SEO and deployment.
