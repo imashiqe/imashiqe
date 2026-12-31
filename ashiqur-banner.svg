@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="366" viewBox="0 0 960 366" role="img" aria-labelledby="title description">
+<title id="title">Ashiqur Rahman · Full-stack software engineer</title>
+<desc id="description">Open to offers. Three floating layers represent the interface, API and database. A terminal cycles through Laravel web applications, Next.js storefronts and Flutter mobile apps.</desc>
+<defs>
+  <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#888577" opacity=".45"/></pattern>
+  <linearGradient id="field"><stop offset="0" stop-color="white" stop-opacity="0"/><stop offset=".23" stop-color="white"/><stop offset=".8" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+  <mask id="fade"><rect x="495" y="66" width="450" height="225" fill="url(#field)"/></mask>
+  <clipPath id="edge"><rect width="960" height="366" rx="18"/></clipPath>
+  <style>
+    .mono{font-family:ui-monospace,Menlo,Consolas,"Liberation Mono",monospace}
+    .sans{font-family:system-ui,"Segoe UI",Arial,sans-serif}
+    .top{animation:lift 6s ease-in-out infinite}
+    .middle{animation:rise 6s ease-in-out infinite}
+    .lamp{animation:glow 3s ease-in-out infinite}
+    .next,.flutter{opacity:0}
+    .laravel{animation:laravel 12s linear infinite}
+    .next{animation:next 12s linear infinite}
+    .flutter{animation:flutter 12s linear infinite}
+    @keyframes lift{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
+    @keyframes rise{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+    @keyframes glow{0%,100%{opacity:.28}50%{opacity:.72}}
+    @keyframes laravel{0%,29%,100%{opacity:1}33%,96%{opacity:0}}
+    @keyframes next{0%,33%,66%,100%{opacity:0}37%,62%{opacity:1}}
+    @keyframes flutter{0%,66%,100%{opacity:0}70%,96%{opacity:1}}
+    @media(prefers-reduced-motion:reduce){.top,.middle,.lamp,.laravel,.next,.flutter{animation:none}}
+  </style>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="960" height="366" fill="#f6f3e9"/>
+<path d="M46 62.5H914" stroke="#d3cebf"/>
+<g transform="translate(48 24)" stroke="#263c39" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect width="31" height="23" rx="5"/><path d="m7 7 5 4.5L7 16m10-.5h7"/>
+</g>
+<text x="90" y="42" class="mono" font-size="17" fill="#263c39">@imashiqe</text>
+<g transform="translate(775 34)"><circle class="lamp" r="9" fill="#79a882"/><circle r="4.5" fill="#316543" stroke="#f6f3e9" stroke-width="1"/></g>
+<text x="793" y="40" class="mono" font-size="15" font-weight="bold" fill="#263c39">OPEN TO OFFERS</text>
+<g fill="#193735"><g transform="translate(47 154) scale(0.09100000 -0.09100000)" aria-label="Ashiqur"><path transform="translate(0.0)" d="M18 0 202 700H432L616 0H480L442 154H192L154 0ZM223 276H411L326 617H308Z"/><path transform="translate(590.0)" d="M276 -14Q179 -14 117.0 28.0Q55 70 42 148L158 178Q165 143 181.5 123.0Q198 103 222.5 94.5Q247 86 276 86Q320 86 341.0 101.5Q362 117 362 140Q362 163 342.0 175.5Q322 188 278 196L250 201Q198 211 155.0 228.5Q112 246 86.0 277.0Q60 308 60 357Q60 431 114.0 470.5Q168 510 256 510Q339 510 394.0 473.0Q449 436 466 376L349 340Q341 378 316.5 394.0Q292 410 256 410Q220 410 201.0 397.5Q182 385 182 363Q182 339 202.0 327.5Q222 316 256 310L284 305Q340 295 385.5 278.5Q431 262 457.5 231.5Q484 201 484 149Q484 71 427.5 28.5Q371 -14 276 -14Z"/><path transform="translate(1070.1)" d="M70 0V700H196V435H214Q222 451 239.0 467.0Q256 483 284.5 493.5Q313 504 357 504Q415 504 458.5 477.5Q502 451 526.0 404.5Q550 358 550 296V0H424V286Q424 342 396.5 370.0Q369 398 318 398Q260 398 228.0 359.5Q196 321 196 252V0Z"/><path transform="translate(1642.1)" d="M70 0V496H196V0ZM133 554Q99 554 75.5 576.0Q52 598 52 634Q52 670 75.5 692.0Q99 714 133 714Q168 714 191.0 692.0Q214 670 214 634Q214 598 191.0 576.0Q168 554 133 554Z"/><path transform="translate(1864.2)" d="M442 -200V57H424Q414 40 395.0 23.5Q376 7 345.5 -3.5Q315 -14 270 -14Q210 -14 159.0 15.5Q108 45 77.0 102.0Q46 159 46 240V256Q46 337 77.0 394.0Q108 451 159.5 480.5Q211 510 270 510Q338 510 373.5 487.5Q409 465 426 436H444V496H568V-200ZM308 96Q367 96 405.5 133.5Q444 171 444 243V253Q444 325 405.0 362.5Q366 400 308 400Q250 400 211.0 362.5Q172 325 172 253V243Q172 171 211.0 133.5Q250 96 308 96Z"/><path transform="translate(2458.2)" d="M259 -8Q201 -8 157.5 18.5Q114 45 90.0 92.0Q66 139 66 200V496H192V210Q192 154 219.5 126.0Q247 98 298 98Q356 98 388.0 136.5Q420 175 420 244V496H546V0H422V65H404Q392 40 359.0 16.0Q326 -8 259 -8Z"/><path transform="translate(3030.3)" d="M70 0V496H194V440H212Q223 470 248.5 484.0Q274 498 308 498H368V386H306Q258 386 227.0 360.5Q196 335 196 282V0Z"/></g> <g transform="translate(49 232) scale(0.07900000 -0.07900000)" aria-label="Rahman"><path transform="translate(0.0)" d="M223 353Q278 351 309.0 348.5Q340 346 358.5 344.0Q377 342 394 339Q424 333 446.0 324.5Q468 316 481.5 301.0Q495 286 501.0 263.5Q507 241 504 207L496 105Q494 75 499.5 48.5Q505 22 528 23Q546 24 559.5 45.5Q573 67 587 107L592 121H615L611 108Q594 47 566.5 16.5Q539 -14 492 -14Q443 -14 421.0 15.5Q399 45 402 82L410 194Q414 247 402.5 278.0Q391 309 349.5 322.5Q308 336 221 336ZM213 336 218 356H263Q335 356 384.0 372.5Q433 389 462.5 419.0Q492 449 505.5 488.0Q519 527 519 572Q519 631 489.5 659.5Q460 688 392 688Q348 688 330.0 670.5Q312 653 298 602L166 106Q158 75 157.0 56.5Q156 38 171.5 29.5Q187 21 225 20L221 0Q198 2 165.0 2.5Q132 3 97 3Q58 3 23.0 2.5Q-12 2 -33 0L-29 20Q5 22 24.0 28.0Q43 34 54.0 52.0Q65 70 74 106L206 602Q215 634 214.5 652.5Q214 671 199.0 679.5Q184 688 147 688L152 708Q166 707 186.0 706.5Q206 706 229.5 705.5Q253 705 275 705Q311 705 347.5 706.0Q384 707 421 707Q522 707 571.0 668.5Q620 630 620 566Q620 499 573.5 447.5Q527 396 444.5 366.0Q362 336 253 336Z"/><path transform="translate(626.0)" d="M132 18Q156 18 187.0 48.5Q218 79 250.0 131.0Q282 183 309.0 249.0Q336 315 352 386L335 278Q297 172 259.0 107.5Q221 43 182.0 14.5Q143 -14 103 -14Q56 -14 32.5 20.0Q9 54 9 107Q9 155 25.0 211.5Q41 268 69.5 324.0Q98 380 135.0 426.0Q172 472 215.5 500.0Q259 528 304 528Q339 528 357.5 493.5Q376 459 365 397L354 391Q361 444 347.0 476.5Q333 509 301 509Q275 509 246.5 483.5Q218 458 191.5 414.5Q165 371 143.5 317.0Q122 263 109.5 205.5Q97 148 97 95Q97 52 106.5 35.0Q116 18 132 18ZM384 514Q408 515 432.0 518.0Q456 521 476 528L351 86Q349 77 345.5 62.5Q342 48 345.5 36.0Q349 24 366 24Q386 24 405.0 46.0Q424 68 443 126L455 163H474L449 90Q435 50 415.5 27.5Q396 5 375.0 -4.5Q354 -14 334 -14Q295 -14 279 12Q266 35 272.0 65.5Q278 96 286 127Z"/><path transform="translate(1111.1)" d="M78 0H-9L189 667Q199 701 186.5 717.0Q174 733 125 733L131 754Q186 755 230.0 765.5Q274 776 311 795ZM106 148Q144 253 178.5 326.0Q213 399 247.0 443.5Q281 488 317.0 508.0Q353 528 392 528Q439 528 456.5 505.5Q474 483 472.0 448.0Q470 413 458 377L361 85Q353 59 354.0 41.0Q355 23 377 23Q396 23 414.5 44.0Q433 65 454 125L467 162H486L461 89Q447 47 426.5 25.0Q406 3 383.5 -5.5Q361 -14 340 -14Q300 -14 284.0 4.0Q268 22 270.5 54.0Q273 86 286 126L381 412Q386 427 390.0 447.0Q394 467 388.5 481.5Q383 496 359 496Q334 496 305.5 473.5Q277 451 247.0 409.0Q217 367 188.0 308.0Q159 249 132.5 176.5Q106 104 83 20Z"/><path transform="translate(1609.1)" d="M121 0H34L154 429Q157 438 159.5 452.5Q162 467 159.0 479.0Q156 491 140 491Q118 491 100.0 468.0Q82 445 62 389L49 352H30L55 425Q70 467 90.5 489.0Q111 511 133.5 519.5Q156 528 176 528Q206 528 219.0 514.5Q232 501 233.5 479.5Q235 458 230.0 434.0Q225 410 219 388ZM404 412Q411 433 413.5 452.0Q416 471 410.5 483.5Q405 496 386 496Q358 496 324.5 461.5Q291 427 256.5 365.5Q222 304 190.0 222.5Q158 141 133 48L166 208Q212 328 252.0 398.0Q292 468 332.5 498.0Q373 528 419 528Q451 528 465.5 513.5Q480 499 483.0 476.0Q486 453 481.5 427.0Q477 401 471 377L369 0H279ZM654 412Q664 443 664.0 469.5Q664 496 642 496Q612 496 579.0 461.0Q546 426 511.0 361.5Q476 297 441.5 210.5Q407 124 375 20L398 148Q437 252 470.0 324.5Q503 397 535.0 442.0Q567 487 601.0 507.5Q635 528 675 528Q717 528 732.0 504.0Q747 480 744.5 445.5Q742 411 731 377L634 85Q624 54 627.0 38.5Q630 23 650 23Q669 23 687.5 44.0Q706 65 727 125L740 162H759L734 89Q720 47 699.5 25.0Q679 3 656.5 -5.5Q634 -14 613 -14Q588 -14 573.5 -6.5Q559 1 551 13Q539 32 543.0 60.5Q547 89 559 126Z"/><path transform="translate(2380.1)" d="M132 18Q156 18 187.0 48.5Q218 79 250.0 131.0Q282 183 309.0 249.0Q336 315 352 386L335 278Q297 172 259.0 107.5Q221 43 182.0 14.5Q143 -14 103 -14Q56 -14 32.5 20.0Q9 54 9 107Q9 155 25.0 211.5Q41 268 69.5 324.0Q98 380 135.0 426.0Q172 472 215.5 500.0Q259 528 304 528Q339 528 357.5 493.5Q376 459 365 397L354 391Q361 444 347.0 476.5Q333 509 301 509Q275 509 246.5 483.5Q218 458 191.5 414.5Q165 371 143.5 317.0Q122 263 109.5 205.5Q97 148 97 95Q97 52 106.5 35.0Q116 18 132 18ZM384 514Q408 515 432.0 518.0Q456 521 476 528L351 86Q349 77 345.5 62.5Q342 48 345.5 36.0Q349 24 366 24Q386 24 405.0 46.0Q424 68 443 126L455 163H474L449 90Q435 50 415.5 27.5Q396 5 375.0 -4.5Q354 -14 334 -14Q295 -14 279 12Q266 35 272.0 65.5Q278 96 286 127Z"/><path transform="translate(2865.1)" d="M122 0H35L155 429Q159 441 161.5 455.5Q164 470 160.0 480.5Q156 491 140 491Q118 491 101.0 469.5Q84 448 63 389L50 352H31L56 425Q78 488 110.5 508.0Q143 528 175 528Q205 528 218.5 515.0Q232 502 233.5 481.5Q235 461 230.5 436.5Q226 412 220 388ZM168 208Q203 298 236.0 359.0Q269 420 301.0 457.5Q333 495 366.5 511.5Q400 528 436 528Q483 528 500.5 505.5Q518 483 516.0 448.5Q514 414 502 377L405 85Q396 58 397.5 40.5Q399 23 421 23Q440 23 458.5 44.0Q477 65 498 125L511 162H530L505 89Q491 47 470.5 25.0Q450 3 427.5 -5.5Q405 -14 384 -14Q360 -14 344.5 -6.0Q329 2 321 15Q310 33 314.0 62.0Q318 91 330 126L425 412Q430 426 433.5 445.5Q437 465 432.0 480.5Q427 496 403 496Q379 496 352.0 475.0Q325 454 296.0 415.5Q267 377 239.0 323.5Q211 270 185.5 205.5Q160 141 139 68Z"/></g></g>
+<text x="51" y="278" class="sans" font-size="25" font-weight="550" fill="#324b45">Full-stack software engineer</text>
+
+<g mask="url(#fade)"><rect x="495" y="66" width="450" height="225" fill="url(#dots)"/></g>
+<g transform="translate(723 167) scale(.90)" stroke="#203a37" stroke-width="1.9" stroke-linejoin="round">
+  <!-- Database layer, with three visible storage slots. -->
+  <path d="m-131 59 111 64q5 3 11 0l135-77 0 12q0 3-3 5l-132 76q-6 3-11 0l-108-62q-4-2-4-6Z" fill="#b4b8a6" transform="translate(0 -4)"/>
+  <path d="m-131 55 134-77q4-2 8 0l114 65q4 3 0 6l-134 77q-5 3-10 0l-112-65q-4-3 0-6Z" fill="#dfdfce"/>
+  <g transform="matrix(.866 .5 0 1 -112 75)" fill="#203a37" stroke="none"><rect width="22" height="3" rx="1.5"/><rect x="28" width="10" height="3" rx="1.5"/><rect x="44" width="7" height="3" rx="1.5"/></g>
+
+  <!-- Service layer. -->
+  <g class="middle">
+    <path d="m-131 21 110 64q6 4 12 0l135-77v12q0 3-4 5L-9 101q-6 4-12 0l-107-62q-4-2-4-6Z" fill="#cb572e"/>
+    <path d="m-131 19 134-77q4-2 8 0L125 7q4 3 0 6l-134 77q-5 3-10 0l-112-65q-4-3 0-6Z" fill="#fc8f58"/>
+    <g transform="matrix(.866 .5 0 1 -111 37)" fill="#683826" stroke="none"><rect width="7" height="3.5" rx="1"/><rect x="11" width="7" height="3.5" rx="1"/><rect x="22" width="7" height="3.5" rx="1"/></g>
+  </g>
+  <!-- Interface layer. The coordinate transform places the code glyph on its surface. -->
+  <g class="top">
+    <path d="m-131-16 110 64q6 4 12 0L126-29v12q0 3-4 5L-9 64q-6 4-12 0l-107-62q-4-2-4-6Z" fill="#132b2b"/>
+    <path d="m-131-19 134-77q4-2 8 0l114 65q4 3 0 6L-9 52q-5 3-10 0l-112-65q-4-3 0-6Z" fill="#284947"/>
+    <g transform="matrix(.95 -.545 .77 .445 -2 -18)" stroke-linecap="round" fill="none">
+      <path d="m-26-15-19 18 19 17m47-35 19 18-19 17" stroke="#f7f3e7" stroke-width="7"/>
+      <path d="m8-22-18 49" stroke="#ff9b65" stroke-width="7"/>
+    </g>
+    <path d="m-106-17 11-6m-7 9 11-6" stroke="#a5c4b5" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</g>
+<rect y="308" width="960" height="58" fill="#183633"/>
+<path d="m52 329 8 8-8 8" stroke="#ff9965" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="mono" font-size="20" fill="#f7f3e7">
+ <text class="laravel" x="79" y="344"><tspan font-weight="bold" fill="#ffb088">Laravel</tspan><tspan dx="13" fill="#9cb4a7">/</tspan><tspan dx="13">Web applications</tspan></text>
+ <text class="next" x="79" y="344"><tspan font-weight="bold" fill="#ffb088">Next.js</tspan><tspan dx="13" fill="#9cb4a7">/</tspan><tspan dx="13">Storefronts</tspan></text>
+ <text class="flutter" x="79" y="344"><tspan font-weight="bold" fill="#ffb088">Flutter</tspan><tspan dx="13" fill="#9cb4a7">/</tspan><tspan dx="13">Mobile apps</tspan></text>
+</g>
+<g transform="translate(859 335)">
+  <g fill="#607a70"><rect width="15" height="4" rx="2"/><rect x="20" width="15" height="4" rx="2"/><rect x="40" width="15" height="4" rx="2"/></g>
+  <g fill="#ffad7b"><rect class="laravel" width="15" height="4" rx="2"/><rect class="next" x="20" width="15" height="4" rx="2"/><rect class="flutter" x="40" width="15" height="4" rx="2"/></g>
+</g></g>
+</svg>
